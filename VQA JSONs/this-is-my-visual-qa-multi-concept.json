@@ -1,0 +1,240 @@
+{
+    "Casey_Caseys boosted board": {
+        "./multi-concept/validation/Casey/Casey_Caseys boosted board_1.png": {
+            "question": "Is Casey wearing a gray shirt and is Caseys boosted board's arrow pointing to the right? ?",
+            "answer": "Yes and yes."
+        },
+        "./multi-concept/validation/Casey/Casey_Caseys boosted board_2.png": {
+            "question": "Where is Casey standing and what is written on Caseys boosted board ?",
+            "answer": "Casey is standing in a room similar to a workshop and the word Boosted is written on Caseys boosted board"
+        },
+        "./multi-concept/validation/Casey/Casey_Caseys boosted board_3.png": {
+            "question": "What is Casey wearing on their eyes and what color are the Caseys boosted board's wheels?",
+            "answer": "Casey is wearing Sunglasses and Caseys boosted board's wheels are orange."
+        },
+        "./multi-concept/validation/Casey/Casey_Caseys boosted board_5.png": {
+            "question": "What is Casey doing and what is painted on Caseys boosted board?",
+            "answer": "Casey is holding up Caseys boosted board which has a large green arrow painted on it."
+        }
+    },
+    "Zak_Zaks dog kona": {
+        "./multi-concept/validation/Zak/Zak_Zaks dog kona_1.png": {
+            "question": "What is Zak doing and what is Zaks dog kona focused on?",
+            "answer": "Zak is reaching for the dog bowl and Zaks dog kona semms to be eating or sniffing the food."
+        },
+        "./multi-concept/validation/Zak/Zak_Zaks dog kona_2.png": {
+            "question": "What are Zak and Zaks dog kona wearing?",
+            "answer": "Zak is wearing a gray T-shirt and Zaks dog kona is wearing a pink and black collar."
+        },
+        "./multi-concept/validation/Zak/Zak_Zaks dog kona_3.png": {
+            "question": "What is Zak’s expression and how is Zaks dog kona behaving ?",
+            "answer": "Zak seems to be talking to the camera and Zaks dog kona seems to be focused on something on the floor."
+        },
+        "./multi-concept/validation/Zak/Zak_Zaks dog kona_4.png": {
+            "question": "What are Zak and Zaks dog kona doing?",
+            "answer": "Zaks dog kona is playing with a purple frisbee and Zak is kneeling on the grass."
+        },
+        "./multi-concept/validation/Zak/Zak_Zaks dog kona_5.png": {
+            "question": "What is Zak doing and what is Zaks dog kona’s posture?",
+            "answer": "Zak is engaging with the dog playfully and Zaks dog kona’s is lying down."
+        }
+    },
+    "Nikki_Nikkis camper bag": {
+        "./multi-concept/validation/Nikki/Nikki_Nikkis camper bag_1.png": {
+            "question": "What is Nikki doing and where is Nikkis camper bag placed ?",
+            "answer": "Nikki is driving a car and Nikkis camper bag is on the back seat."
+        },
+        "./multi-concept/validation/Nikki/Nikki_Nikkis camper bag_2.png": {
+            "question": "Where is Nikki sitting and what is the color of Nikkis camper bag?",
+            "answer": "Nikki is in the back of the car and Nikkis camper bag is blue with gray straps."
+        },
+        "./multi-concept/validation/Nikki/Nikki_Nikkis camper bag_3.png": {
+            "question": "Where is Nikkis camper bag and what is Nikki doing?",
+            "answer": "Nikkis camper bag is in the car and Nikki is sitting in the backseat."
+        },
+        "./multi-concept/validation/Nikki/Nikki_Nikkis camper bag_4.png": {
+            "question": "What is Nikki's expression and where is Nikkis camper bag placed?",
+            "answer": "Nikki looks emotional or teary-eyed and Nikkis camper bag is in the back of the car."
+        },
+        "./multi-concept/validation/Nikki/Nikki_Nikkis camper bag_5.png": {
+            "question": "Where is Nikki and where is Nikkis camper bag placed?",
+            "answer": "Nikki is at the open car door and Nikkis camper bag is placed on the left side of the back seat on a temporary bed."
+        }
+    },
+    "Zak_Zaks dog coffee": {
+        "./multi-concept/validation/Zak/Zak_Zaks dog coffee_1.png": {
+            "question": "What is Zak doing and what is Zaks dog coffee standing near to?",
+            "answer": "Zak is standing in a kitchen, giving a hand signal or command. Zaks dog coffee is standing next to a fridge and a plate on the floor."
+        },
+        "./multi-concept/validation/Zak/Zak_Zaks dog coffee_2.png": {
+            "question": "What is Zak doing and what is Zaks dog coffee doing?",
+            "answer": "Zak is standing in the kitchen with arms crossed and Zaks dog coffee is leaning on the kitchen counter."
+        },
+        "./multi-concept/validation/Zak/Zak_Zaks dog coffee_3.png": {
+            "question": "What is Zak doing and what is Zaks dog coffee focused on?",
+            "answer": "Zak is kneeling and possibly giving a command and Zaks dog coffee is focused on Zak and the treats on the floor."
+        },
+        "./multi-concept/validation/Zak/Zak_Zaks dog coffee_4.png": {
+            "question": "What are Zak and Zaks dog coffee wearing?",
+            "answer": "Zak is wearing a light blue shirt and dark jeans and Zaks dog coffee is wearing a harness with a leash ."
+        },
+        "./multi-concept/validation/Zak/Zak_Zaks dog coffee_5.png": {
+            "question": "What is Zak doing and how does Zaks dog coffee appear?",
+            "answer": "Zak is smiling and petting the dog and Zaks dog coffee appears to be happy with its tongue out."
+        }
+    },
+    "Sherry_Sherrys road bike": {
+        "./multi-concept/validation/Sherry/Sherry_Sherrys road bike_1.png": {
+            "question": "What is under Sherry and what is next to the Sherrys road bike?",
+            "answer": "There is a exercise mat and a foam roller under Sherry and there is a wall and a keyboard next to Sherrys road bike."
+        },
+        "./multi-concept/validation/Sherry/Sherry_Sherrys road bike_2.png": {
+            "question": "What is Sherry wearing and where is Sherrys road bike placed?",
+            "answer": "Sherry is wearing a black and gray cycling kit and Sherrys road bike is placed next to a wall near the door."
+        },
+        "./multi-concept/validation/Sherry/Sherry_Sherrys road bike_3.png": {
+            "question": "what is Sherry carrying and What is the position of Sherrys road bike?",
+            "answer": "Sherry is carrying a laptop and a cup and Sherrys road bike is mounted upside down."
+        },
+        "./multi-concept/validation/Sherry/Sherry_Sherrys road bike_4.png": {
+            "question": "Which one is Sherry and which one is Sherrys road bike?",
+            "answer": "Sherry is the woman and Sherrys road bike is the one right behind her."
+        },
+        "./multi-concept/validation/Sherry/Sherry_Sherrys road bike_5.png": {
+            "question": "What is Sherry wearing and which one is Sherrys road bike?",
+            "answer": "Sherry is wearing a black and orange cycling kit and a blue helmet and Sherrys road bike is the one in front."
+        }
+    },
+    "Casey_Caseys son": {
+        "./multi-concept/validation/Casey/Casey_Caseys son_1.png": {
+            "question": "What are Casey and Caseys son wearing?",
+            "answer": "Casey is wearing a white shirt and sunglasses. Caseys son is wearing a hoodie with starts and stripes that resembles the American flag."
+        },
+        "./multi-concept/validation/Casey/Casey_Caseys son_2.png": {
+            "question": "What is Casey wearing and what is Caseys son doing?",
+            "answer": "Casey is wearing a red shirt, sunglasses, and a backwards cap and Caseys son is driving the car."
+        },
+        "./multi-concept/validation/Casey/Casey_Caseys son_3.png": {
+            "question": "What direction are Casey and Caseys son looking at?",
+            "answer": "Casey is looking towards the camera while Caseys son is looking straight ahead at the road."
+        },
+        "./multi-concept/validation/Casey/Casey_Caseys son_4.png": {
+            "question": "What accessory does Casey have and what is Caseys son holding?",
+            "answer": "Casey has Sunglasses and Caseys son is holding a passport."
+        },
+        "./multi-concept/validation/Casey/Casey_Caseys son_5.png": {
+            "question": "What are Casey and Caseys son doing?",
+            "answer": "Casey is gesturing with his hand while Caseys son is looking at something off to the side while walking in an airport."
+        }
+    },
+    "Blippi_Blippis shoes": {
+        "./multi-concept/validation/Blippi/Blippi_Blippis shoes_1.png": {
+            "question": "Where is Blippi and What color are Blippis shoes ?",
+            "answer": "Blippi seems to be walking on a treadmil in a gym and Blippis shoes are primarily blue with orange accents."
+        },
+        "./multi-concept/validation/Blippi/Blippi_Blippis shoes_2.png": {
+            "question": "Which one is Blippi and whibe one is Blippis shoes ?",
+            "answer": "Blippi is the man wearing blue and orange outfit and Blippis shoes are the blue and orange sneakers he is wearing."
+        },
+        "./multi-concept/validation/Blippi/Blippi_Blippis shoes_3.png": {
+            "question": "Is Blippi weraing Blippis shoes?",
+            "answer": "No, Blippi is wearing brown roller skates while Blippis shoes are placed beside him."
+        },
+        "./multi-concept/validation/Blippi/Blippi_Blippis shoes_4.png": {
+            "question": "Do Blippis shoes match the color of Blippi's outfit?",
+            "answer": "Yes, Blippi is wearing a colorful blue and orange outfit matching Blippis shoes."
+        },
+        "./multi-concept/validation/Blippi/Blippi_Blippis shoes_5.png": {
+            "question": "What is Blippi doing and what color are Blippis shoes ?",
+            "answer": "Blippi is looking to his side in a helmet shop. Blippis shoes are blue and orange."
+        }
+    },
+    "Alex_Alexs everyday bag": {
+        "./multi-concept/validation/Alex/Alex_Alexs everyday bag_1.png": {
+            "question": "How is Alex styled and What is Alexs everyday bag ?",
+            "answer": "Alex is wearing a velvet pink top and minimal jewelry. Alexs everyday bag is a Louis Vuitton handbag."
+        },
+        "./multi-concept/validation/Alex/Alex_Alexs everyday bag_2.png": {
+            "question": "What is Alex doing and What is inside Alexs everyday bag ?",
+            "answer": "Alex is holding and looking inside Alexs everyday bag. There is a black object inside Alexs everyday bag."
+        },
+        "./multi-concept/validation/Alex/Alex_Alexs everyday bag_3.png": {
+            "question": "What is Alex showing and What kind of hardware does Alexs everyday bag have?",
+            "answer": "Alex is showing how to hold Alexs everyday bag by its strap. Alexs everyday bag has gold hardware."
+        },
+        "./multi-concept/validation/Alex/Alex_Alexs everyday bag_4.png": {
+            "question": "Where is Alex and what was taken out of Alexs everyday bag?",
+            "answer": "Alex seems to be in a bedroom and a camera was taken out of Alexs everyday bag."
+        },
+        "./multi-concept/validation/Alex/Alex_Alexs everyday bag_5.png": {
+            "question": "What is Alex doing and which one is Alexs everyday bag?",
+            "answer": "Alex is holding up and possibly comparing two bags. The smaller bag on the right is Alexs everyday bag."
+        }
+    },
+    "Alex_Alexs hat": {
+        "./multi-concept/validation/Alex/Alex_Alexs hat_1.png": {
+            "question": "Where is Alex and Where is Alexs hat located ?",
+            "answer": "Alex is sitting inside a room and Alexs hat is hanging on the wall behind Alex"
+        },
+        "./multi-concept/validation/Alex/Alex_Alexs hat_2.png": {
+            "question": "What is Alex wearing and is Alexs hat being worn ?",
+            "answer": "Alex is wearing a light white shirt. No, Alexs hat is hanging on the wall."
+        },
+        "./multi-concept/validation/Alex/Alex_Alexs hat_3.png": {
+            "question": "Is Alex interacting with Alexs hat?",
+            "answer": "No, Alex seems to be posing with her dress while Alexs hat is hanging on the wall."
+        },
+        "./multi-concept/validation/Alex/Alex_Alexs hat_4.png": {
+            "question": "What is Alex doing and what is Alexs hat made off?",
+            "answer": "Alex seems to be talking to the camera while facing a mirror. The hat is made of straw."
+        },
+        "./multi-concept/validation/Alex/Alex_Alexs hat_5.png": {
+            "question": "What is Alex wearing and Where is Alexs hat positioned in relation to Alex?",
+            "answer": "Alex is wearing a green dress and Alexs hat is placed behind her head on the wall."
+        }
+    },
+    "Nikki_Nikkis car": {
+        "./multi-concept/validation/Nikki/Nikki_Nikkis car_1.png": {
+            "question": "What is Nikki wearing and what color Nikkis car?",
+            "answer": "Nikki is wearing a black tank top and Nikkis car is silver or light green."
+        },
+        "./multi-concept/validation/Nikki/Nikki_Nikkis car_2.png": {
+            "question": "What is Nikki lifting and which one is Nikkis car?",
+            "answer": "Nikki is lifting a larg suitcase or cargo box and Nikkis car is the light green vehicle behind her."
+        },
+        "./multi-concept/validation/Nikki/Nikki_Nikkis car_3.png": {
+            "question": "What does Nikki appear to be doing and what is on top of Nikkis car?",
+            "answer": "Nikki is standing next to Nikkis car and seems to be talking to a man and there is a black rooftop cargo box on top of Nikkis car."
+        },
+        "./multi-concept/validation/Nikki/Nikki_Nikkis car_4.png": {
+            "question": "What is Nikki doing and where is Nikkis car located?",
+            "answer": "Nikki is smiling at the camera and Nikkis car is in a garage or repair shop."
+        },
+        "./multi-concept/validation/Nikki/Nikki_Nikkis car_5.png": {
+            "question": "What is Nikki’s posture and what is Nikkis car set up for?",
+            "answer": "Nikki is Leaning forward toward the camera and Nikkis car is set up for camping or sleeping.."
+        }
+    },
+    "Gab_Gabs puppy lili": {
+        "./multi-concept/validation/Gab/Gab_Gabs puppy lili_1.png": {
+            "question": "What is Gab doing and what is Gabs puppy lili's expression ?",
+            "answer": "Gab is cuddling Gabs puppy lili which has a calm or curious expression."
+        },
+        "./multi-concept/validation/Gab/Gab_Gabs puppy lili_2.png": {
+            "question": "What is Gab doing and what is Gabs puppy lili wearing?",
+            "answer": "Gab is holding Gabs puppy lili which wearing a red holiday sweater."
+        },
+        "./multi-concept/validation/Gab/Gab_Gabs puppy lili_3.png": {
+            "question": "What is Gab wearing and where is Gabs puppy lili?",
+            "answer": "Gab is wearing a light pink top and Gabs puppy lili is sitting on a bed with two people."
+        },
+        "./multi-concept/validation/Gab/Gab_Gabs puppy lili_4.png": {
+            "question": "What is Gab wearing and what is Gabs puppy lili doing?",
+            "answer": "gab is wearing a white top and Gabs puppy lili is squirming or moving its paw."
+        },
+        "./multi-concept/validation/Gab/Gab_Gabs puppy lili_5.png": {
+            "question": "Where is Gab looking and what is Gabs puppy lili looking at ?",
+            "answer": "Gab has her eyes closed while Gabs puppy lili is looking off into the distance."
+        }
+    }
+}

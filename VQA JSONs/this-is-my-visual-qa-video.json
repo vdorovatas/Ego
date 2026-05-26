@@ -1,0 +1,1697 @@
+{
+    "Caseys boosted board": {
+        "./eval_segments/c3dd6244-9148-4dac-94a2-4ffa2f16b71a.mp4": [
+            {
+                "id": 1,
+                "question": "What is the color of the Casey's boosted board?",
+                "answer": "The skateboard contains green, black and orange colors."
+            },
+            {
+                "id": 3,
+                "question": "What happens to Casey's boosted board in the video?",
+                "answer": "Someone puts it on the road and starts riding it."
+            }
+        ],
+        "./eval_segments/20815458-92ea-4586-8b96-3de2c190c085.mp4": [
+            {
+                "id": 3,
+                "question": "What is happening to Casey's boosted board?",
+                "answer": "Casey's boosted board is being shown to the camera by a man."
+            }
+        ],
+        "./eval_segments/d6d288bd-ea7f-4942-ae8b-96e2bdb6477d.mp4": [
+            {
+                "id": 1,
+                "question": "What is the main focus of the video?",
+                "answer": "A person standing on the beach with Casey's boosted board visible in front of him."
+            },
+            {
+                "id": 4,
+                "question": "What material is the surface under Casey's boosted board made off ?",
+                "answer": "It is a asphalt/concrete road."
+            }
+        ],
+        "./eval_segments/f8ea4a9a-fbf2-49a1-8ab0-2a61e31e2b23.mp4": [
+            {
+                "id": 1,
+                "question": "What is the main visual feature of Casey's boosted board?",
+                "answer": "Casey's boosted board has a green arrow design."
+            },
+            {
+                "id": 3,
+                "question": "What happens to Casey's boosted board in the video?",
+                "answer": "The man holds up the board and then places it down."
+            }
+        ],
+        "./eval_segments/480eb8ca-381f-4b09-90f9-f2743660b958.mp4": [
+            {
+                "id": 1,
+                "question": "What is the main feature of Casey's boosted board?",
+                "answer": "Casey's boosted board has a green arrow design on it."
+            },
+            {
+                "id": 2,
+                "question": "What does the green arrow design on Casey's boosted board signify?",
+                "answer": "The green arrow design likely signifies the direction of the board's movement or the brand's logo."
+            },
+            {
+                "id": 3,
+                "question": "Does Casey's boosted board contain anything red ? If so, what ?",
+                "answer": "Casey's boosted board has red wheels that add to the board's aesthetic appeal and possibly provide better visibility."
+            }
+        ],
+        "./eval_segments/82edfb82-c590-4092-8585-ca7930a13687.mp4": [
+            {
+                "id": 1,
+                "question": "What is happening to Casey's boosted board in the video?",
+                "answer": "There is a man holding Casey's boosted board in their hands."
+            }
+        ],
+        "./eval_segments/71bad277-e4ac-47d3-b621-aea2e51b39d1.mp4": [
+            {
+                "id": 3,
+                "question": "What happens to Casey's boosted board in the video?",
+                "answer": "Casey's boosted board is put into a bag by a man."
+            }
+        ],
+        "./eval_segments/e6ae2593-7907-4ec0-8965-2974b939d810.mp4": [
+            {
+                "id": 2,
+                "question": "What is the color of Casey's boosted board?",
+                "answer": "The skateboard deck is green and black."
+            },
+            {
+                "id": 4,
+                "question": "Does any part of Casey's boosted board contain orange?",
+                "answer": "The wheels of the skateboard are orange."
+            }
+        ],
+        "./eval_segments/d3b6a00d-eda7-4510-82bc-6ee9eccc4d6c.mp4": [
+            {
+                "id": 3,
+                "question": "What is the person doing with Casey's boosted board?",
+                "answer": "The person seem to be falling while jumping down steps using Casey's boosted board."
+            }
+        ],
+        "./eval_segments/8ff24ac9-bd53-4527-be59-0d9824538bfe.mp4": [
+            {
+                "id": 2,
+                "question": "What is the color of Casey's boosted board wheels?",
+                "answer": "The skateboard wheels are orange."
+            }
+        ],
+        "./eval_segments/9f6de3dc-6f2f-4f6d-8fe7-ac7f84190cd2.mp4": [
+            {
+                "id": 2,
+                "question": "What is happening to Casey's boosted board in the video?",
+                "answer": "Casey's boosted board is being ridden on a cobblestone street."
+            }
+        ]
+    },
+    "Gabs puppy lili": {
+        "./eval_segments/e843fa40-6c7e-4c37-a07d-86d345aa7f0d.mp4": [
+            {
+                "id": 1,
+                "question": "What is the puppy's name?",
+                "answer": "The puppy's name is Gab's puppy Lili."
+            },
+            {
+                "id": 2,
+                "question": "What is Gab's puppy Lili wearing ?",
+                "answer": "Gab's puppy Lili is wearing a blue bow-tie."
+            },
+            {
+                "id": 3,
+                "question": "What kind of environment is Gab's puppy Lili in?",
+                "answer": "Gab's puppy Lili is in a garden with yellow daffodils and a white house in the background."
+            },
+            {
+                "id": 4,
+                "question": "What is Gab's puppy Lili doing in the video?",
+                "answer": "Gab's puppy Lili appears to be sitting still and looking around, possibly observing something off-camera."
+            }
+        ],
+        "./eval_segments/8ac02754-675a-4fca-b4c8-ffbb285c607b.mp4": [
+            {
+                "id": 2,
+                "question": "What is Gab's puppy Lili doing in the video?",
+                "answer": "Gab's puppy Lili is sleeping under a beige blanket."
+            },
+            {
+                "id": 4,
+                "question": "What is the color of the blanket Gab's puppy Lili is sleeping under?",
+                "answer": "Gab's puppy Lili sleeps on a bed with a white mattress and a beige blanket."
+            }
+        ],
+        "./eval_segments/2c42e4c5-6ab0-4b2f-9e36-25ef5afada85.mp4": [
+            {
+                "id": 1,
+                "question": "What is the color of Gab's puppy Lili in the video?",
+                "answer": "Gab's puppy Lili is black and brown."
+            }
+        ],
+        "./eval_segments/918d66de-f6fd-4aba-a545-b554b4ddebad.mp4": [
+            {
+                "id": 2,
+                "question": "What color is the blanket Gab's puppy Lili is lying on?",
+                "answer": "Gab's puppy Lili is lying on a light blue blanket."
+            }
+        ],
+        "./eval_segments/3e726855-9185-4cc7-8424-83b42fdd652c.mp4": [
+            {
+                "id": 2,
+                "question": "What is Gab's puppy Lili doing in the video?",
+                "answer": "Gab's puppy Lili is lying on a pink blanket and appears to be resting or sleeping."
+            },
+            {
+                "id": 3,
+                "question": "What kind of environment does Gab's puppy Lili live in?",
+                "answer": "Gab's puppy Lili lives in a cozy house with wooden floors."
+            }
+        ],
+        "./eval_segments/cffe19d2-70f2-47fe-a5f0-3314c0ddfa5d.mp4": [
+            {
+                "id": 1,
+                "question": "What is the color of Gab's puppy Lili?",
+                "answer": "Gab's puppy Lili has brown fur."
+            },
+            {
+                "id": 3,
+                "question": "What is Gab's puppy Lili doing in the video?",
+                "answer": "Gab's puppy Lili is being held close by a person showing signs of care and love."
+            }
+        ],
+        "./eval_segments/92f217a4-0d18-4b0f-a6b2-8d473fcd11b8.mp4": [
+            {
+                "id": 2,
+                "question": "What kind of flooring is in the room where the Gab's puppy Lili is standing?",
+                "answer": "The flooring in the room is wooden."
+            },
+            {
+                "id": 3,
+                "question": "What is Gab's puppy Lili wearing?",
+                "answer": "Gab's puppy Lili is wearing a black collar and a harness."
+            }
+        ],
+        "./eval_segments/0d847a03-b9f0-457d-8814-931bd927755a.mp4": [
+            {
+                "id": 2,
+                "question": "What is Gab's puppy Lili wearing?",
+                "answer": "Gab's puppy Lili is wearing a red sweater with white patterns."
+            }
+        ],
+        "./eval_segments/4ffada24-ec7d-40e0-a4a0-cf10cfcb0b5f.mp4": [
+            {
+                "id": 3,
+                "question": "What is Gab's puppy Lili doing in the video?",
+                "answer": "Gab's puppy Lili is playing with a black object, possibly a toy or piece of clothing."
+            }
+        ]
+    },
+    "Alexs everyday bag": {
+        "./eval_segments/79e93645-b24f-4490-b3b0-70334080c0cd.mp4": [
+            {
+                "id": 1,
+                "question": "What is the color of Alex's everyday bag?",
+                "answer": "The color of Alex's everyday bag is brown."
+            },
+            {
+                "id": 2,
+                "question": "What brand is Alex's everyday bag?",
+                "answer": "Alex's everyday bag is from the brand Louis Vuitton, as indicated by the distinctive pattern and logo."
+            },
+            {
+                "id": 3,
+                "question": "What features does Alex's everyday bag have?",
+                "answer": "Alex's everyday bag has a zipper closure, two straps for carrying, and a small front pocket."
+            },
+            {
+                "id": 4,
+                "question": "How is Alex's everyday bag interacted with in the video?",
+                "answer": "A woman interacts with Alex's everyday bag by holding it up and showing it to the camera, possibly highlighting its design or features."
+            },
+            {
+                "id": 5,
+                "question": "What is the significance of Alex's everyday bag in the video?",
+                "answer": "The Alex's everyday bag is the main focus of the video with a person discussing its features."
+            }
+        ],
+        "./eval_segments/6396b795-b176-4da2-9860-dd2061fd4c73.mp4": [
+            {
+                "id": 1,
+                "question": "What is the main feature of Alex's everyday bag?",
+                "answer": "Alex's everyday bag is a brown Louis Vuitton monogram canvas bag with a black strap."
+            },
+            {
+                "id": 5,
+                "question": "What is the purpose of Alex's everyday bag?",
+                "answer": "The purpose of Alex's everyday bag is likely for daily use, such as carrying personal items, documents, and possibly a laptop or other small electronics."
+            }
+        ],
+        "./eval_segments/c7d225f8-7b48-4fdc-9b9e-3ac5d4e31347.mp4": [
+            {
+                "id": 1,
+                "question": "What is the main material of Alex's everyday bag?",
+                "answer": "Alex's everyday bag is made of brown leather with a distinctive pattern and gold-colored zipper and logo."
+            },
+            {
+                "id": 4,
+                "question": "What can be inferred about Alex's style based on Alex's everyday bag?",
+                "answer": "Based on the bag's design and quality, it can be inferred that Alex values style and possibly has a preference for luxury or designer items."
+            }
+        ],
+        "./eval_segments/7c20196d-2539-4014-9672-b0448d382ba1.mp4": [
+            {
+                "id": 4,
+                "question": "What is the significance of the gold-colored hardware on Alex's everyday bag?",
+                "answer": "The gold-colored hardware on Alex's everyday bag adds a touch of luxury and elegance to the bag, making it stand out as a fashionable accessory."
+            }
+        ],
+        "./eval_segments/1b22801d-eb0a-4580-96b2-89bbd894c634.mp4": [
+            {
+                "id": 3,
+                "question": "What are some features of Alex's everyday bag?",
+                "answer": "Some features of Alex's everyday bag include a top handle, a front zipper pocket, and a small side pocket. It also has a black strap for carrying over the shoulder."
+            }
+        ],
+        "./eval_segments/639dd5ca-7b26-48e9-a479-eef4035b3e91.mp4": [
+            {
+                "id": 4,
+                "question": "What type of closure does Alex's everyday bag have?",
+                "answer": "The strap of Alex's everyday bag has a buckle closure."
+            }
+        ],
+        "./eval_segments/3bd6f021-4d43-4a5f-89c8-cd7bb02c0d16.mp4": [
+            {
+                "id": 4,
+                "question": "What are the straps of Alex's everyday bag made of?",
+                "answer": "The straps are made of black material, possibly leather or a leather-like synthetic."
+            },
+            {
+                "id": 5,
+                "question": "What is the purpose of the gold-colored metal pieces on Alex's everyday bag?",
+                "answer": "The gold-colored metal pieces serve as decorative accents and functional hardware for the bag's structure and attachments."
+            }
+        ],
+        "./eval_segments/adfdf5b7-f422-4d70-ba9e-c32a77b19898.mp4": [
+            {
+                "id": 2,
+                "question": "What pattern does Alex's everyday bag feature?",
+                "answer": "It features a repeating pattern of interlocking LV monograms in brown and tan on a dark background."
+            },
+            {
+                "id": 5,
+                "question": "What accessories are visible on Alex's everyday bag?",
+                "answer": "There are two black straps, a small front pocket with a zipper, and a top handle."
+            }
+        ],
+        "./eval_segments/c99c38c2-59d8-414b-8937-a5155be207a0.mp4": [
+            {
+                "id": 4,
+                "question": "What are the straps of Alex's everyday bag like?",
+                "answer": "The straps of Alex's everyday bag are black and appear to be adjustable."
+            },
+            {
+                "id": 5,
+                "question": "What is the significance of the gold-colored zipper pull on Alex's everyday bag?",
+                "answer": "The gold-colored zipper pull on Alex's everyday bag adds a touch of luxury and complements the monogram pattern."
+            }
+        ],
+        "./eval_segments/2ee378c9-cbaa-40d2-8ac3-5c8e2086c15e.mp4": [
+            {
+                "id": 1,
+                "question": "What is the main material of Alex's everyday bag?",
+                "answer": "The main material of Alex's everyday bag appears to be a combination of leather and fabric, with a patterned design that includes the brand's logo."
+            },
+            {
+                "id": 3,
+                "question": "What are some features of Alex's everyday bag?",
+                "answer": "Some features of Alex's everyday bag include a top handle, a shoulder strap, a zipper closure, and a small front pocket with a flap closure. It also has a structured shape and a compact size, suitable for carrying essentials."
+            }
+        ],
+        "./eval_segments/0a9b3e6c-3d0c-485f-9226-36b705b577f8.mp4": [
+            {
+                "id": 1,
+                "question": "What is the main feature of Alex's everyday bag?",
+                "answer": "Alex's everyday bag is a brown Louis Vuitton backpack with a distinctive monogram pattern."
+            },
+            {
+                "id": 3,
+                "question": "What type of camera is in Alex's everyday bag?",
+                "answer": "A black DSLR camera is inside Alex's bag, indicating an interest in photography."
+            }
+        ]
+    },
+    "Alexs hat": {
+        "./eval_segments/6a270f59-3f9a-44b5-8970-b668ce9f74fd.mp4": [
+            {
+                "id": 1,
+                "question": "What is the color of Alex's hat?",
+                "answer": "The color of Alex's hat is light brown."
+            },
+            {
+                "id": 4,
+                "question": "How does Alex interact with Alex's hat during the video?",
+                "answer": "She is talking to the camera with Alex's hat being visible in the background."
+            }
+        ],
+        "./eval_segments/0f2d8663-234a-4649-bd11-bba68c685828.mp4": [
+            {
+                "id": 2,
+                "question": "Where is Alex's hat ?",
+                "answer": "Alex's hat is hanging on a white pegboard on the wall."
+            },
+            {
+                "id": 3,
+                "question": "What does Alex's hat look like in terms of design?",
+                "answer": "Alex's hat has a wide brim and a flat crown, typical of a sun hat."
+            },
+            {
+                "id": 4,
+                "question": "Is there anything else hanging on the wall with Alex's hat?",
+                "answer": "Yes, there are several small pictures or notes pinned to the board along with Alex's hat."
+            }
+        ],
+        "./eval_segments/b87f2694-5f41-4619-947b-c4002b496bc3.mp4": [
+            {
+                "id": 3,
+                "question": "What is the significance of Alex's hat in the context of the video?",
+                "answer": "Alex's hat is a hat that adds a casual and decorative element to the scene."
+            }
+        ],
+        "./eval_segments/a2ea1faf-73ee-4095-9a1d-6ad4ff1de4bf.mp4": [
+            {
+                "id": 4,
+                "question": "Does Alex's hat have any visible logos or designs?",
+                "answer": "Yes, there is a black ribbon around the Alex's hat."
+            }
+        ],
+        "./eval_segments/00167ed4-076e-4d44-b0f9-013bc6cc5619.mp4": [
+            {
+                "id": 4,
+                "question": "What is the material of Alex's hat?",
+                "answer": "The material of Alex's hat appears to be straw."
+            }
+        ],
+        "./eval_segments/c365c541-7787-4819-b1df-cb75925ce861.mp4": [
+            {
+                "id": 2,
+                "question": "Is Alex's hat worn by anyone in the video?",
+                "answer": "No, it is hanging on the wall behind the person in the video."
+            }
+        ],
+        "./eval_segments/84ed9fcc-512e-450a-93bc-138a7047520c.mp4": [
+            {
+                "id": 2,
+                "question": "Where is Alex's hat displayed in the video?",
+                "answer": "Alex's hat is displayed on a wall rack with other small items and photos."
+            },
+            {
+                "id": 3,
+                "question": "What type of wall decoration does Alex's hat appear to be?",
+                "answer": "Alex's hat appears to be a sun hat or cowboy hat put on the wall for decoration."
+            }
+        ],
+        "./eval_segments/d9b0ee4f-ec36-4b13-9507-20970d72df91.mp4": [
+            {
+                "id": 2,
+                "question": "Where is Alex's hat in the video?",
+                "answer": "Alex's hat is hanging on a wall-mounted corkboard in the background."
+            }
+        ],
+        "./eval_segments/ce4ce14c-1eae-4546-96a4-c70ee69c8ace.mp4": [
+            {
+                "id": 4,
+                "question": "How does the person interact with Alex's hat throughout the video?",
+                "answer": "Alex's hat is visible in the background but she does not interact with it."
+            }
+        ]
+    },
+    "Zaks dog kona": {
+        "./eval_segments/86c02e3a-5811-4d5d-8d17-9a47a92e490f.mp4": [
+            {
+                "id": 1,
+                "question": "What is the dog's name?",
+                "answer": "The dog's name is Zak's dog Kona."
+            },
+            {
+                "id": 2,
+                "question": "What color is Zak's dog Kona's collar?",
+                "answer": "Zak's dog Kona collar is red with a pink stripe."
+            },
+            {
+                "id": 3,
+                "question": "What is Zak's dog Kona eating from?",
+                "answer": "The dog is eating from a metal bowl."
+            },
+            {
+                "id": 4,
+                "question": "What is Zak feeding Zak's dog Kona?",
+                "answer": "Zak is feefing Zak's dog Kona pieces of food, possibly treats or small bites."
+            }
+        ],
+        "./eval_segments/370b6967-f2ea-459f-92ff-19fb89843530.mp4": [
+            {
+                "id": 1,
+                "question": "What is Zak's dog Kona doing in the video?",
+                "answer": "Zak's dog Kona is playing with a small toy that resembles a bone."
+            },
+            {
+                "id": 2,
+                "question": "Where is Zak's dog Kona?",
+                "answer": "Zak's dog Kona is inside a cage."
+            }
+        ],
+        "./eval_segments/ccf58625-6d46-445e-9e8d-0e250e5f379a.mp4": [
+            {
+                "id": 2,
+                "question": "What is Zak's dog Kona doing in the video?",
+                "answer": "Zak's dog Kona is moving around inside a metal cage, sniffing and exploring its surroundings."
+            },
+            {
+                "id": 5,
+                "question": "What is Zak's dog Kona wearing?",
+                "answer": "Zak's dog Kona is wearing a pink collar."
+            }
+        ],
+        "./eval_segments/f2d91b58-56e1-487c-ae37-efbbe37bcdd7.mp4": [
+            {
+                "id": 1,
+                "question": "What is Zak's dog Kona?",
+                "answer": "Zak's dog Kona is a Poodle or Poodle mix."
+            },
+            {
+                "id": 3,
+                "question": "Where does Zak's dog Kona play with the blue toy?",
+                "answer": "Zak's dog Kona plays with the blue toy in a fenced grassy area and later inside a house on a tiled floor."
+            },
+            {
+                "id": 4,
+                "question": "What is Zak's dog Kona doing in the final scene of the video?",
+                "answer": "In the final scene, Zak's dog Kona is lying down on a tiled floor indoors, looking relaxed and content."
+            },
+            {
+                "id": 5,
+                "question": "What kind of environment is Zak's dog Kona playing in?",
+                "answer": "Zak's dog Kona is playing in an outdoor grassy environment."
+            }
+        ],
+        "./eval_segments/913c308b-a7c1-4dca-96ab-5bcac6d985ca.mp4": [
+            {
+                "id": 2,
+                "question": "What color is Zak's dog Kona's bed?",
+                "answer": "Blue."
+            },
+            {
+                "id": 5,
+                "question": "What is Zak's dog Kona doing?",
+                "answer": "Sleeping."
+            }
+        ],
+        "./eval_segments/ccaf0bfa-ee3f-484e-92c3-dbedeb12e791.mp4": [
+            {
+                "id": 3,
+                "question": "What activity is Zak's dog Kona engaged in?",
+                "answer": "Zak's dog Kona seems to be lying down and licking the person's hand."
+            }
+        ],
+        "./eval_segments/b8e8783e-651b-4b3c-b56c-5ac939db252e.mp4": [
+            {
+                "id": 1,
+                "question": "What is the dog's name?",
+                "answer": "Zak's dog Kona."
+            },
+            {
+                "id": 2,
+                "question": "What color is Zak's dog Kona?",
+                "answer": "Zak's dog Kona is brown."
+            },
+            {
+                "id": 3,
+                "question": "What activity is Zak's dog Kona engaged in?",
+                "answer": "Zak's dog Kona is on the grass possibly urinating."
+            }
+        ],
+        "./eval_segments/80926066-9d9f-4018-b942-8a8af3150da8.mp4": [
+            {
+                "id": 1,
+                "question": "What is Zak's dog Kona doing in the video?",
+                "answer": "Zak's dog Kona is sniffing the grass in the yard."
+            },
+            {
+                "id": 3,
+                "question": "Where is Zak's dog Kona located in the video?",
+                "answer": "Zak's dog Kona is located in a yard with a brick house, white door, and a chain-link fence in the background."
+            },
+            {
+                "id": 4,
+                "question": "What can be inferred about Zak's dog Kona's behavior from the video?",
+                "answer": "Zak's dog Kona seems to be enjoying its time outdoors, actively engaging with its environment by sniffing the grass."
+            }
+        ],
+        "./eval_segments/734b6b82-7e9f-4728-a42f-47ac5cbc50f3.mp4": [
+            {
+                "id": 4,
+                "question": "What is Zak's dog Kona doing ?",
+                "answer": "Zak's dog Kona is eating the food which is spilled on the floor."
+            }
+        ]
+    },
+    "Zaks dog coffee": {
+        "./eval_segments/2aa6bd7f-d38b-432a-881c-dd8d191b20f3.mp4": [
+            {
+                "id": 1,
+                "question": "What is the dog's name?",
+                "answer": "Zak's dog Coffee"
+            },
+            {
+                "id": 2,
+                "question": "What does the Zak's dog Coffee do with the plate on the floor?",
+                "answer": "Zak's dog Coffee approaches the plate and sniffs it."
+            },
+            {
+                "id": 3,
+                "question": "How does the person interact with the Zak's dog Coffee?",
+                "answer": "The person uses hand gestures to communicate with Zak's dog Coffee, possibly trying to get it to move away from the plate or perform a trick."
+            }
+        ],
+        "./eval_segments/915ce7b9-3776-4109-870f-dbafb74c4d57.mp4": [
+            {
+                "id": 2,
+                "question": "What is Zak's dog Coffee doing ?",
+                "answer": "Zak's dog Coffee is receiving obedience training."
+            },
+            {
+                "id": 3,
+                "question": "How does Zak's dog Coffee respond to commands during the training session?",
+                "answer": "Zak's dog Coffee responds by following commands and performing actions such as sitting, standing, and walking on command."
+            }
+        ],
+        "./eval_segments/874d070e-3480-4f0d-b6ba-a59c5c813820.mp4": [
+            {
+                "id": 3,
+                "question": "Describe Zak's dog Coffee and its environment.",
+                "answer": "Zak's dog Coffee appears to be a brown labrador retriever in a room with purple walls."
+            }
+        ]
+    },
+    "Reynards keyboard": {
+        "./eval_segments/beb3d933-0414-41d2-ad78-0152edc270eb.mp4": [
+            {
+                "id": 1,
+                "question": "What is the main feature of Reynard's keyboard?",
+                "answer": "Reynard's keyboard is a black, modern, wireless model with a sleek design that complements the minimalist aesthetic of the workspace."
+            },
+            {
+                "id": 2,
+                "question": "How does Reynard's keyboard contribute to the overall aesthetic of the workspace?",
+                "answer": "The presence of Reynard's keyboard suggests a focus on technology and efficiency, indicating that Reynard values a clean and organized workspace for productivity."
+            }
+        ],
+        "./eval_segments/fc087215-178c-41e6-bb29-3170ea1c1f60.mp4": [
+            {
+                "id": 4,
+                "question": "What is the brand of Reynard's keyboard?",
+                "answer": "The brand of Reynard's keyboard is Logitech."
+            }
+        ],
+        "./eval_segments/c20d6914-6d81-45ee-a5a5-c939fd2c5ef6.mp4": [
+            {
+                "id": 2,
+                "question": "Where is Reynard's keyboard located?",
+                "answer": "It is located on a wooden desk in front of a computer monitor."
+            },
+            {
+                "id": 3,
+                "question": "What is Reynard's keyboard?",
+                "answer": "It appears to be a standard black keyboard."
+            },
+            {
+                "id": 4,
+                "question": "Is there anything else on the desk besides Reynard's keyboard?",
+                "answer": "Yes, there are several other items on the desk including a cup, a notebook, and a plant."
+            }
+        ],
+        "./eval_segments/4af135d8-e993-4253-830c-330853c4deaa.mp4": [
+            {
+                "id": 3,
+                "question": "Is Reynard's keyboard connected to a computer or other device?",
+                "answer": "Yes, Reynard's keyboard appears to be connected to a computer or other device as part of a desktop setup."
+            }
+        ],
+        "./eval_segments/8e7fd644-d7f9-4f01-a910-85bd9c3dd235.mp4": [
+            {
+                "id": 2,
+                "question": "What type of keys does Reynard's keyboard have?",
+                "answer": "It has standard QWERTY keys with yellow accents for function keys."
+            },
+            {
+                "id": 3,
+                "question": "Is there any branding on Reynard's keyboard?",
+                "answer": "Yes, there is a logitech logo on the of the keyboard."
+            },
+            {
+                "id": 5,
+                "question": "Are there any additional keys or features on Reynard's keyboard?",
+                "answer": "No, there are no additional keys or features visible in this view."
+            }
+        ],
+        "./eval_segments/35387cdd-77b8-40c1-9886-66c970f09649.mp4": [
+            {
+                "id": 4,
+                "question": "What other objects are present on the desk along with Reynard's keyboard?",
+                "answer": "Other objects present include a laptop, a monitor, a mouse, a book, and some decorative items like plants and framed pictures."
+            }
+        ],
+        "./eval_segments/17c91f2c-dc46-403e-a70f-4566c396e39d.mp4": [
+            {
+                "id": 2,
+                "question": "Is Reynard's keyboard connected to a laptop?",
+                "answer": "No there is no indication of Reynard's keyboard being connected to the laptop in the video."
+            },
+            {
+                "id": 5,
+                "question": "What is the color scheme of Reynard's keyboard in the video?",
+                "answer": "The color scheme of the keyboard is black."
+            }
+        ],
+        "./eval_segments/5911805b-6c5e-4424-a6f7-ab2bafe4cf91.mp4": [
+            {
+                "id": 3,
+                "question": "Where is Reynard's keyboard located?",
+                "answer": "Reynard's keyboard is located on a desk in front of a computer monitor."
+            }
+        ],
+        "./eval_segments/b32199d6-c8a4-4c2e-9029-8af6eada77c0.mp4": [
+            {
+                "id": 2,
+                "question": "Can you see Reynard's keyboard ? What else is on the desk besides Reynard's keyboard?",
+                "answer": "Yes. There is also a computer monitor and some plants on the desk."
+            },
+            {
+                "id": 4,
+                "question": "What is the person doing with Reynard's keyboard?",
+                "answer": "The person is typing on Reynard's keyboard."
+            }
+        ]
+    },
+    "Nikkis car": {
+        "./eval_segments/90c7a674-1ae5-4cc8-9fc1-96bec2883d7d.mp4": [
+            {
+                "id": 1,
+                "question": "What is the color of Nikki's car?",
+                "answer": "Nikki's car is silver-green."
+            },
+            {
+                "id": 2,
+                "question": "What is on top of Nikki's car?",
+                "answer": "There is a black roof rack on top of Nikki's car."
+            },
+            {
+                "id": 5,
+                "question": "Is there someone inside Nikki's car? if so, describe them.",
+                "answer": "Yes there is a woman behind the steering wheel."
+            }
+        ],
+        "./eval_segments/5c08c8ba-1ea5-4b9a-81cd-40fc5af463ca.mp4": [
+            {
+                "id": 2,
+                "question": "What items are visible in Nikki's car?",
+                "answer": "A water bottle is visible inside Nikki's car."
+            }
+        ],
+        "./eval_segments/d4dde55c-90dd-4add-909f-a059b961194f.mp4": [
+            {
+                "id": 1,
+                "question": "What type of car is Nikki's car?",
+                "answer": "Nikki's car is a silver-green hatchback."
+            },
+            {
+                "id": 2,
+                "question": "Is there something attached to Nikki's car? If so, describe it.",
+                "answer": "Yes, there is a black bicycle attached to the back of Nikki's car via a bike rack."
+            },
+            {
+                "id": 4,
+                "question": "Describe other vehicles visible in the parking lot where Nikki's car is parked?",
+                "answer": "Yes, there are other vehicles visible in the parking lot, including a white van and several other cars."
+            },
+            {
+                "id": 5,
+                "question": "What kind of setting is Nikki's car parked in, and what can be seen in the background?",
+                "answer": "Nikki's car is parked in a parking lot with trees and a building in the background."
+            }
+        ],
+        "./eval_segments/0dd0a871-68b6-4e90-9d76-8edaf5f9a89f.mp4": [
+            {
+                "id": 4,
+                "question": "How does the person interact with Nikki's car?",
+                "answer": "She walks towards the car, takes an item which seem to be a white cloth and puts it on the bench."
+            }
+        ],
+        "./eval_segments/a77f537d-c1f4-414e-8e19-e503b17d394d.mp4": [
+            {
+                "id": 1,
+                "question": "Which one is Nikki's car?",
+                "answer": "The silver-green car on the right side with a dog sitting in the trunk."
+            },
+            {
+                "id": 4,
+                "question": "What is in the trunk of Nikki's car?",
+                "answer": "There is a dog, a white blanket and some clothes the trunk of Nikki's car."
+            }
+        ],
+        "./eval_segments/f59c0d9a-9c4b-4df9-b438-db5d94ebc91e.mp4": [
+            {
+                "id": 2,
+                "question": "What is happening with Nikki's car in the video?",
+                "answer": "There are items such as a cooler and a crate of bottled drinks being loaded into Nikki's car."
+            },
+            {
+                "id": 4,
+                "question": "What is Nikki's car used for ?",
+                "answer": "Nikki's car seem to be used for storing and moving objects for camping trips."
+            }
+        ],
+        "./eval_segments/842d548f-a62a-4f6c-b09e-fe3336176e92.mp4": [
+            {
+                "id": 2,
+                "question": "What type of vehicle is parked behind Nikki's car?",
+                "answer": "A blue van is parked behind Nikki's car."
+            },
+            {
+                "id": 5,
+                "question": "How is the person interacting with Nikki's car in the video?",
+                "answer": "She is standing in front of Nikki's car holding up a roof box."
+            }
+        ],
+        "./eval_segments/184e26f1-cb5f-4995-b0d7-5ad8c2a1939f.mp4": [
+            {
+                "id": 4,
+                "question": "What is the setting of the video with respect to Nikki's car?",
+                "answer": "The video happens in front of the car. It is recorded outdoors under a canopy, with a wooden table and some items on it."
+            }
+        ],
+        "./eval_segments/3dc2adf5-f24b-4f52-b969-bc6386b6daf1.mp4": [
+            {
+                "id": 2,
+                "question": "Where is Nikki's car?",
+                "answer": "The car is parked on a dirt road with a forested area in the background."
+            },
+            {
+                "id": 3,
+                "question": "What items are visible inside Nikki's car?",
+                "answer": "A red object and a hat are visible inside Nikki's car."
+            }
+        ],
+        "./eval_segments/736a7818-9cb4-4364-8133-0159cc89c72f.mp4": [
+            {
+                "id": 4,
+                "question": "What is the condition of Nikki's car?",
+                "answer": "The car's exterior appears to be in good condition, with no visible damage or scratches."
+            },
+            {
+                "id": 5,
+                "question": "What is the setting in which Nikki's car is parked?",
+                "answer": "Nikki's car is parked in a residential area with a house and greenery in the background."
+            }
+        ],
+        "./eval_segments/1d302c84-7258-4e6f-b8c9-6c8900c3bf96.mp4": [
+            {
+                "id": 2,
+                "question": "What is attached to Nikki's car?",
+                "answer": "There is a black roofbox attached to Nikki's car."
+            }
+        ],
+        "./eval_segments/546e4000-2044-4ffa-a704-aa708cf7b7bf.mp4": [
+            {
+                "id": 4,
+                "question": "What else can be seen in the vieo besides Nikki's car?",
+                "answer": "A bench, a dog and a board."
+            }
+        ],
+        "./eval_segments/8fd0cd42-6a09-44a9-bc79-5f7c5c850678.mp4": [
+            {
+                "id": 2,
+                "question": "Is there anything attached to Nikki's car? If so, describe it.",
+                "answer": "Yes, there is a roof rack attached to Nikki's car."
+            }
+        ],
+        "./eval_segments/ef257f27-8ea4-409f-ac51-2bf4819306b5.mp4": [
+            {
+                "id": 1,
+                "question": "What is happening to Nikki's car in the video?",
+                "answer": "Nikki's car is being lifted for maintenance or repair work."
+            },
+            {
+                "id": 4,
+                "question": "What is likely to happen to Nikki's car?",
+                "answer": "The Nikki's car is likely going to be lifted to undergo some maintenance."
+            }
+        ],
+        "./eval_segments/b5e14981-6b68-4e26-92c9-94d8c396ce48.mp4": [
+            {
+                "id": 3,
+                "question": "What items are visible besides Nikki's car?",
+                "answer": "There is a dog, a person, a book, a table and a bench, a blue bowl, water and the mountains and sky in the background."
+            }
+        ],
+        "./eval_segments/1e63dfba-366b-48d8-982c-f372c27c8fac.mp4": [
+            {
+                "id": 5,
+                "question": "How does the person interact with Nikki's car?",
+                "answer": "She is standing in front of it holding up a bicycle before going indoors."
+            }
+        ],
+        "./eval_segments/741ce099-df14-47f3-bcfa-cec2111f80df.mp4": [
+            {
+                "id": 2,
+                "question": "What is attached to the roof of Nikki's car?",
+                "answer": "A Thule roof box is attached to the roof of Nikki's car."
+            }
+        ],
+        "./eval_segments/982060e4-9b24-42b6-8523-c7e21d547a49.mp4": [
+            {
+                "id": 4,
+                "question": "What can be seen around Nikki's car in the video ?",
+                "answer": "The video shows Nikki's car in a parking lot with a person posing next to it."
+            }
+        ],
+        "./eval_segments/a765ccc6-d974-465a-ab5c-da501339f4e1.mp4": [
+            {
+                "id": 3,
+                "question": "How does the person interact with Nikki's car ?",
+                "answer": "She tries to open the engine compartment of Nikki's car."
+            }
+        ],
+        "./eval_segments/815b5cd1-5ceb-4e98-b660-5f79d0254c9d.mp4": [
+            {
+                "id": 2,
+                "question": "What items are visible inside  Nikki's car?",
+                "answer": "A white object is visible in the trunk of Nikki's car."
+            }
+        ],
+        "./eval_segments/a6690fd2-c45b-4ff7-8843-307be51d93be.mp4": [
+            {
+                "id": 2,
+                "question": "What type of vehicle is parked next to Nikki's car?",
+                "answer": "A blue van is parked next to Nikki's car."
+            }
+        ],
+        "./eval_segments/75426cd3-af0b-449b-834d-74f422f5bcfe.mp4": [
+            {
+                "id": 5,
+                "question": "What does the video show about Nikki's car?",
+                "answer": "The video shows Nikki's car being parked in an offroad desert area with a person posing next to it for the camera."
+            }
+        ],
+        "./eval_segments/daf49b71-dfd5-4de5-9723-a936a96c0480.mp4": [
+            {
+                "id": 3,
+                "question": "What type of vehicle is Nikki's car?",
+                "answer": "Nikki's car is a silver-green sedan."
+            },
+            {
+                "id": 5,
+                "question": "Is there any other object on top of Nikki's car ? If so, describe it.",
+                "answer": "Yes, there is a roof box on top."
+            }
+        ],
+        "./eval_segments/45c487db-c8ac-4199-8e9b-9837c9321c5b.mp4": [
+            {
+                "id": 3,
+                "question": "What action is being performed in front of Nikki's car?",
+                "answer": "A woman seems to be squatting with a container in her hands."
+            }
+        ],
+        "./eval_segments/ef715ed5-df15-46f9-8cbd-6507cc489e08.mp4": [
+            {
+                "id": 2,
+                "question": "Where is Nikki's car ?",
+                "answer": "Nikki's car is parked in a grassy area with a picnic table nearby."
+            }
+        ],
+        "./eval_segments/ae0d1375-72bb-4cfb-9845-a70180d6b992.mp4": [
+            {
+                "id": 2,
+                "question": "What items are visible inside Nikki's car?",
+                "answer": "Only a white sheet is visible in Nikki's car trunk."
+            }
+        ],
+        "./eval_segments/e09c998b-c354-4d89-9c33-e58a3a43c426.mp4": [
+            {
+                "id": 5,
+                "question": "What is happening with Nikki's car in the video?",
+                "answer": "Nikki's car is seen in a garage besides a man and a woman, with the man possibly inspecting it."
+            }
+        ],
+        "./eval_segments/ee9882a6-c8ab-4427-9fef-22bf73acf51e.mp4": [
+            {
+                "id": 3,
+                "question": "Where is Nikki's car in this video?",
+                "answer": "Nikki's car seem to be in a garage."
+            }
+        ],
+        "./eval_segments/c02fa2b8-5ce9-4e51-8bf5-8847970de56e.mp4": [
+            {
+                "id": 5,
+                "question": "Describe other vehicles than Nikki's car in the video.",
+                "answer": "There is a white van and a black car in a distance besides Nikki's car in the video."
+            }
+        ],
+        "./eval_segments/08be3209-50ce-46b5-8330-36bfa731f796.mp4": [
+            {
+                "id": 3,
+                "question": "What does the video show about Nikki's car?",
+                "answer": "The video shows Nikki's car going past the camera in an offroad terrain with a woman driving it."
+            }
+        ],
+        "./eval_segments/4c923814-846a-45d0-8c01-e0754ac116b9.mp4": [
+            {
+                "id": 5,
+                "question": "Which car in the video belong to Nikki ?",
+                "answer": "The silver-green car on the left side."
+            }
+        ],
+        "./eval_segments/8be4c4af-439e-46fb-9301-d7063889a601.mp4": [
+            {
+                "id": 4,
+                "question": "How is the person interacting with Nikki's car?",
+                "answer": "The person is sitting in the front seat with the door open. She is reaching from there to make coffee on a table beside the car."
+            }
+        ],
+        "./eval_segments/fb670268-d96a-4172-968c-3a8c03c4fcd9.mp4": [
+            {
+                "id": 1,
+                "question": "What does video show about Nikki's car?",
+                "answer": "The video shows Nikki's car in a garage with two men standing next to it before switching to an indoor scene with people."
+            }
+        ],
+        "./eval_segments/8498f6a7-b00f-407c-bf9f-b3c5b96eda48.mp4": [
+            {
+                "id": 4,
+                "question": "What is the dog doing in relation to Nikki's car?",
+                "answer": "The dog is standing next to Nikki's car, looking towards the camera."
+            },
+            {
+                "id": 5,
+                "question": "Are there any other objects near Nikki's car?",
+                "answer": "Yes, there is a dog, camping supplies and a solar panel setup near Nikki's car."
+            }
+        ],
+        "./eval_segments/c3e742b1-76fa-4d6b-aae5-6ee02b19864e.mp4": [
+            {
+                "id": 2,
+                "question": "Which one is the Nikki's car?",
+                "answer": "The silver-green car on the right side."
+            },
+            {
+                "id": 3,
+                "question": "Is there anything in the vicinity of Nikki's car? if so, describe it.",
+                "answer": "Yes, there is a silver car and two people standing near the car. There is also a small brown and white dog on a leash."
+            }
+        ],
+        "./eval_segments/8385bea0-cf31-4392-893b-82d0caf8a4d7.mp4": [
+            {
+                "id": 2,
+                "question": "What is inside Nikki's car?",
+                "answer": "There is a dog bed visible inside the car."
+            },
+            {
+                "id": 4,
+                "question": "Where is the dog food bowl located in relation to Nikki's car?",
+                "answer": "The dog food bowl is on the ground in front of the open door of Nikki's car."
+            }
+        ],
+        "./eval_segments/77f7b30d-5f26-4d7f-b100-a93d8e62a94b.mp4": [
+            {
+                "id": 4,
+                "question": "Which car in the video is Nikki's car?",
+                "answer": "The silver-green sedan."
+            }
+        ],
+        "./eval_segments/cdee0d89-7779-49a3-aec2-281b17ad1888.mp4": [
+            {
+                "id": 4,
+                "question": "How does the person interact with Nikki's car?",
+                "answer": "She takes items such as a blue bag from the front seat of Nikki's car."
+            }
+        ],
+        "./eval_segments/acfef918-a620-49fc-998a-9854fb74ceb2.mp4": [
+            {
+                "id": 2,
+                "question": "What is happening with Nikki's car in the video?",
+                "answer": "A person is pushing a white mattress inside Nikki's car."
+            }
+        ],
+        "./eval_segments/0a7adbe1-b8b2-4583-81b3-73626e0ac649.mp4": [
+            {
+                "id": 5,
+                "question": "Is Nikki's car moving in the video?",
+                "answer": "No it is parked in a grassy area with multiple lying next to it."
+            }
+        ]
+    },
+    "Caseys son": {
+        "./eval_segments/62f2e99f-f73d-4a03-ac1b-9f5db52af9e3.mp4": [
+            {
+                "id": 1,
+                "question": "What is the main activity that Casey's son is engaged in during the video?",
+                "answer": "Casey's son is seen touching his shoulder with a humble expression near the beach."
+            },
+            {
+                "id": 2,
+                "question": "What is the relationship between the man in the red and white shirt and Casey's son?",
+                "answer": "The man in the red and white shirt appears to be assisting or instructing Casey's son on how to prepare the red jet-ski."
+            }
+        ],
+        "./eval_segments/6bc8c6dd-9d3a-47c1-8817-b5ea3bc5e972.mp4": [
+            {
+                "id": 1,
+                "question": "What is Casey's son wearing in the video?",
+                "answer": "Casey's son appears to be topless."
+            }
+        ],
+        "./eval_segments/5570c439-0138-4e58-9c07-16edc7d06d2a.mp4": [
+            {
+                "id": 4,
+                "question": "What is Casey's son wearing in the video?",
+                "answer": "Casey's son is wearing striped swim trunks."
+            }
+        ],
+        "./eval_segments/26ff59aa-b477-4323-b260-e0b867ea4191.mp4": [
+            {
+                "id": 4,
+                "question": "What is Casey's son wearing?",
+                "answer": "He is wearing a white shirt with a blue design in front."
+            }
+        ],
+        "./eval_segments/5b7a78cf-eee7-4f96-b327-870337e94a7e.mp4": [
+            {
+                "id": 1,
+                "question": "What is the main activity of the Casey's son in the video?",
+                "answer": "The main activity of Casey's son in the video appears to be walking through an airport or a similar public space."
+            },
+            {
+                "id": 2,
+                "question": "What are some distinctive features of the Casey's son's attire?",
+                "answer": "Casey's son is wearing a costume that resembles the american flag with white stars and red stripes visible on it."
+            },
+            {
+                "id": 3,
+                "question": "What is Casey's son holding in their hand?",
+                "answer": "Casey's son is holding a smartphone in their hand."
+            }
+        ]
+    },
+    "Reynards work chair": {
+        "./eval_segments/fc087215-178c-41e6-bb29-3170ea1c1f60.mp4": [
+            {
+                "id": 1,
+                "question": "What is the color of Reynard's work chair?",
+                "answer": "Reynard's work chair is black with a mesh backrest and armrests."
+            },
+            {
+                "id": 3,
+                "question": "What type of material does Reynard's work chair appear to be made of?",
+                "answer": "Reynard's work chair appears to be made of a combination of mesh fabric and sturdy plastic."
+            }
+        ],
+        "./eval_segments/a6080270-a620-461e-8e41-e3ceb0c1201f.mp4": [
+            {
+                "id": 3,
+                "question": "What design features can be observed on Reynard's work chair?",
+                "answer": "The backrest of Reynard's work chair has a textured pattern and a contoured design for ergonomic support."
+            }
+        ],
+        "./eval_segments/59281ced-a3cd-4f64-b59e-487aba0a9b5b.mp4": [
+            {
+                "id": 5,
+                "question": "How does Reynard's work chair contribute to the workspace setup?",
+                "answer": "Reynard's work chair contributes to the workspace setup by providing comfort and support."
+            }
+        ],
+        "./eval_segments/d9ca7b2d-0eff-454f-bcf4-3027bc90160b.mp4": [
+            {
+                "id": 2,
+                "question": "Does the color of Reynard's work chair match the keyboard?",
+                "answer": "Yes, they are both black."
+            }
+        ],
+        "./eval_segments/c20d6914-6d81-45ee-a5a5-c939fd2c5ef6.mp4": [
+            {
+                "id": 2,
+                "question": "How is Reynard's work chair interacted with in the video?",
+                "answer": "Reynard's work chair is moved possibly for the purpose of seating on."
+            }
+        ],
+        "./eval_segments/f45fb421-d728-4255-a5d2-06f8fe35eb1a.mp4": [
+            {
+                "id": 4,
+                "question": "How is Reynard's work being used in the video?",
+                "answer": "A person is sitting on Reynard's work chair while working with a computer."
+            }
+        ],
+        "./eval_segments/a0201dfa-3a84-4d8e-add6-8ab9fa38b180.mp4": [
+            {
+                "id": 1,
+                "question": "What is the color of Reynard's work chair?",
+                "answer": "Reynard's work chair is gray."
+            },
+            {
+                "id": 2,
+                "question": "What is Reynard's work chair made of?",
+                "answer": "The backrest of Reynard's work chair is made of plastic mesh material."
+            },
+            {
+                "id": 3,
+                "question": "How does the person adjust the height of Reynard's work chair?",
+                "answer": "He adjusts the height of Reynard's work chairr by pushing a lever behind the seat."
+            },
+            {
+                "id": 4,
+                "question": "What is the purpose of the adjustment knob on Reynard's work chair?",
+                "answer": "The adjustment knob allows for fine-tuning of Reynard's work chair's height and angle to ensure comfort."
+            }
+        ],
+        "./eval_segments/4af135d8-e993-4253-830c-330853c4deaa.mp4": [
+            {
+                "id": 4,
+                "question": "Where is Reynard's work chair located in relation to the desk?",
+                "answer": "Reynard's work chair is positioned in front of the desk."
+            }
+        ],
+        "./eval_segments/1fc7f0e2-3d5d-4b4f-a04e-13475332efe2.mp4": [
+            {
+                "id": 5,
+                "question": "How does Reynard's work chair contribute to the overall aesthetic of the workspace?",
+                "answer": "Reynard's work chair contributes to the overall aesthetic by providing a professional and comfortable seating option that matches the contemporary vibe of the room."
+            }
+        ],
+        "./eval_segments/06778569-68c6-4c02-8500-d61c4a52c7c9.mp4": [
+            {
+                "id": 3,
+                "question": "What items are on the desk next to Reynard's work chair?",
+                "answer": "There is a potted plant and some office supplies on the desk."
+            }
+        ],
+        "./eval_segments/e1e95141-f3d7-44fb-9b1a-cfb8adddd90a.mp4": [
+            {
+                "id": 3,
+                "question": "How does the person interact with Reynard's work chair?",
+                "answer": "He adjusts the Reynard's work chair's height and backrest support."
+            },
+            {
+                "id": 4,
+                "question": "What is the setting in which the person uses Reynard's work chair?",
+                "answer": "The setting appears to be an office or home workspace with a desk, plants, and modern decor."
+            }
+        ],
+        "./eval_segments/9c97afe3-3805-4246-981c-81990ce87983.mp4": [
+            {
+                "id": 2,
+                "question": "What type of backrest does Reynard's work chair have?",
+                "answer": "The backrest of Reynard's work chair appears to be padded and ergonomic."
+            }
+        ],
+        "./eval_segments/537661ad-e488-4e32-9afa-e02199912e53.mp4": [
+            {
+                "id": 2,
+                "question": "What does Reynard's work chair face?",
+                "answer": "There is a  desk in front of Reynard's work chair."
+            },
+            {
+                "id": 3,
+                "question": "What other items except Reynard's work chair are visible ?",
+                "answer": "There is a desk, computer monitor, a keyboard, a mouse, and some small plants for decoration."
+            }
+        ],
+        "./eval_segments/fcc0c4a5-afb5-4236-9727-93546a50625b.mp4": [
+            {
+                "id": 5,
+                "question": "Is the object shown in the video Reynard's work chair?",
+                "answer": "Yes it is."
+            }
+        ],
+        "./eval_segments/290733d4-1416-4340-b707-d9fd5ca71ff2.mp4": [
+            {
+                "id": 5,
+                "question": "What is the significance of the cylindrical metal rod in the structure of Reynard's work chair?",
+                "answer": "The cylindrical metal rod serves as a structural support, connecting the backrest to the seat and providing stability to the chair."
+            }
+        ]
+    },
+    "Blippis shoes": {
+        "./eval_segments/844c8f75-082f-4f11-a6a4-c832fc398c70.mp4": [
+            {
+                "id": 1,
+                "question": "What color are Blippi's shoes in the video?",
+                "answer": "Blippi's shoes are blue, white and orange."
+            },
+            {
+                "id": 3,
+                "question": "What does the prson do with Blippi's shoes in the video?",
+                "answer": "Blippi's shoes are being worn by the person."
+            },
+            {
+                "id": 5,
+                "question": "What is the significance of Blippi's shoes in the context of the video?",
+                "answer": "Blippi's shoes do not have a significance in the context of this video except for being worn by a person and their colorful appearance matching the scene."
+            }
+        ],
+        "./eval_segments/e56af0d8-13e9-4235-95bb-42af3b47a99b.mp4": [
+            {
+                "id": 5,
+                "question": "Are there any other objects in the video that match the color of Blippi's shoes?",
+                "answer": "Yes, there are pink and blue helmets that match the color of Blippi's shoes."
+            }
+        ],
+        "./eval_segments/74526af8-fa5c-439c-a0ef-3b05baaa222c.mp4": [
+            {
+                "id": 5,
+                "question": "What is happening to Blippi's shoes in the video?",
+                "answer": "Blippi's shoes are worn by a person who is kneeling down."
+            }
+        ],
+        "./eval_segments/5ac84ae1-d73c-4d3a-8280-b8fab3266de9.mp4": [
+            {
+                "id": 2,
+                "question": "Are Blippi's shoes visible in the video?",
+                "answer": "Yes, Blippi's shoes are visible throughout the video as they are worn by the person who moves around the indoor play area."
+            },
+            {
+                "id": 4,
+                "question": "How do Blippi's shoes contribute to the overall theme of the video?",
+                "answer": "The choice of bright blue and orange for Blippi's shoes suggests a fun and energetic personality that fits well with the lively atmosphere of the play area."
+            }
+        ],
+        "./eval_segments/f308bab2-1b30-4eec-bc90-3adecb3f4ad0.mp4": [
+            {
+                "id": 4,
+                "question": "How do Blippi's shoes appear to be in terms of condition and style?",
+                "answer": "Blippi's shoes appear to be well-maintained and stylish."
+            }
+        ],
+        "./eval_segments/4c0927d8-6384-45cc-9214-29d82d2145cf.mp4": [
+            {
+                "id": 3,
+                "question": "What is happening to Blippi's shoes in the video?",
+                "answer": "A person is seen wearing Blippi's shoes while climbing down a spiral spring structure."
+            },
+            {
+                "id": 5,
+                "question": "What additional items are visible near Blippi's shoes in the video?",
+                "answer": "A green metal structure and a metal spring are visible near Blippi's shoes."
+            }
+        ],
+        "./eval_segments/2355a7e5-617b-4c42-bf91-30eed2066780.mp4": [
+            {
+                "id": 3,
+                "question": "What is the significance of Blippi's shoes in the video?",
+                "answer": "Blippi's shoes are a part of their colorful outfit possibly to engage children for watching the video."
+            }
+        ],
+        "./eval_segments/dc1638d8-8095-4c18-81d1-e5d01059d158.mp4": [
+            {
+                "id": 1,
+                "question": "Are Blippi's shoes being worn?",
+                "answer": "No, Blippi's shoes are put the side of the man in the video."
+            }
+        ],
+        "./eval_segments/a737ebdf-11db-4f91-b017-e26c159c942a.mp4": [
+            {
+                "id": 3,
+                "question": "How does Blippi interact with Blippi's shoes during the video?",
+                "answer": "Blippi interacts with Blippi's shoes by walking in a playful manner around while wearing them."
+            }
+        ],
+        "./eval_segments/6bbf4443-ac30-4f7d-a6be-edbcf1ea63b1.mp4": [
+            {
+                "id": 1,
+                "question": "What color are Blippi's shoes?",
+                "answer": "Blippi's shoes are orange with blue and green accents."
+            }
+        ],
+        "./eval_segments/c230fa84-8d6d-4002-8346-fb082fdbf08e.mp4": [
+            {
+                "id": 1,
+                "question": "What color are Blippi's shoes in the video?",
+                "answer": "Blippi's shoes are orange and blue with a white sole and a small white star on the side."
+            }
+        ],
+        "./eval_segments/b1a07272-114f-4568-8bbc-6dbb85102721.mp4": [
+            {
+                "id": 3,
+                "question": "Are Blippi's shoes new or worn?",
+                "answer": "Blippi's shoes appear to be worn but well-maintained."
+            },
+            {
+                "id": 5,
+                "question": "How do Blippi's shoes complement the overall outfit?",
+                "answer": "Blippi's blue shoes with white soles and laces complement the bright and playful colors of his outfit, adding a casual and fun element to his appearance."
+            }
+        ],
+        "./eval_segments/7479469d-0eef-4d4d-a768-6f6abb55a0b1.mp4": [
+            {
+                "id": 2,
+                "question": "Are Blippi's shoes made of a specific material?",
+                "answer": "Yes, they appear to be made of rubber or a similar material."
+            },
+            {
+                "id": 5,
+                "question": "Do Blippi's shoes match the outfit they are wearing?",
+                "answer": "Yes, Blippi's shoes match the overall outfit, which includes a blue shirt, gray pants, an orange hat, and orange suspenders."
+            }
+        ],
+        "./eval_segments/c700fa40-dfad-417d-ae5f-c27627a77cfe.mp4": [
+            {
+                "id": 3,
+                "question": "What is happening to Blippi's shoes in the video?",
+                "answer": "A person is seen wearing Blippi's shoes while jogging."
+            }
+        ],
+        "./eval_segments/41874898-4847-4e13-a693-60099e383456.mp4": [
+            {
+                "id": 2,
+                "question": "Are Blippi's shoes worn by someone in this video ?",
+                "answer": "Yes, Blippi's shoes are worn by someone who is stepping on a perforated metal platform."
+            }
+        ],
+        "./eval_segments/39457167-3f6a-4ff9-8c51-8bcb4ac690fc.mp4": [
+            {
+                "id": 3,
+                "question": "What is the design on Blippi's shoes?",
+                "answer": "Blippi's shoes are casual sneakers in orange, blue and white."
+            }
+        ],
+        "./eval_segments/80e52ecd-2b4d-47f1-9feb-f395dcb95298.mp4": [
+            {
+                "id": 3,
+                "question": "What is the primary material of Blippi's shoes as shown in the video?",
+                "answer": "The primary material of Blippi's shoes appears to be a synthetic blend commonly used for durability and comfort."
+            },
+            {
+                "id": 4,
+                "question": "Are there any patterns or designs on Blippi's shoes in the video?",
+                "answer": "Yes, there are patterns on the sides of Blippi's shoes, which include stripes and other decorative elements."
+            }
+        ],
+        "./eval_segments/92759271-9449-4f77-a134-fdbb380fe8e8.mp4": [
+            {
+                "id": 5,
+                "question": "Where are Blippi's shoes placed?",
+                "answer": "Blippi's shoes are placed on the ground to the sides of a piece of wood."
+            }
+        ],
+        "./eval_segments/a8489d92-e3b3-4f94-94f6-b73b772f426b.mp4": [
+            {
+                "id": 5,
+                "question": "Are there any distinctive features on Blippi's shoes?",
+                "answer": "Colorful design with orange laces."
+            }
+        ],
+        "./eval_segments/9c042603-92e8-4a2a-ae1f-5d14dc6b1660.mp4": [
+            {
+                "id": 3,
+                "question": "What type of environment is Blippi's shoes placed in?",
+                "answer": "Blippi's shoes are worn by a person and placed on a green machine inside an indoor ice rink."
+            }
+        ],
+        "./eval_segments/20bec8ad-3d49-4ee3-ae1f-271bcec0633d.mp4": [
+            {
+                "id": 3,
+                "question": "What happens to Blippi's shoes in the video?",
+                "answer": "The person takes off the Blippi's shoes from his foot."
+            }
+        ],
+        "./eval_segments/0e91143d-7a18-40be-b22b-ef542e958151.mp4": [
+            {
+                "id": 3,
+                "question": "What is the style of Blippi's shoes in the video?",
+                "answer": "Blippi's shoes are casual, with one pair being sneakers and the other a more formal style with suspenders."
+            }
+        ],
+        "./eval_segments/ef5cf112-7cf6-413d-becd-f6ee93ef3033.mp4": [
+            {
+                "id": 5,
+                "question": "Are there any other objects in the room that match the color scheme of Blippi's shoes?",
+                "answer": "Yes, the blue and orange walls match the the color scheme of Blippi's shoes."
+            }
+        ]
+    },
+    "Nikkis camper bag": {
+        "./eval_segments/f0896cf1-0566-46af-b7fa-4b987ef47715.mp4": [
+            {
+                "id": 1,
+                "question": "What is the main color of Nikki's camper bag?",
+                "answer": "The main color of Nikki's camper bag is blue."
+            },
+            {
+                "id": 2,
+                "question": "Is there anything distinctive about the design of Nikki's camper bag?",
+                "answer": "There are no distinctive designs visible on Nikki's camper bag."
+            }
+        ],
+        "./eval_segments/e4b5c6ed-4548-4864-997d-7fb60fc3387c.mp4": [
+            {
+                "id": 2,
+                "question": "Which one is Nikki's camper bag?",
+                "answer": "Nikki's camper bag is the blue camper bag on the right side of the video."
+            },
+            {
+                "id": 3,
+                "question": "How does the person interact with Nikki's camper bag?",
+                "answer": "She seems to be grabbing Nikki's camper bag at the beginning of the video."
+            }
+        ],
+        "./eval_segments/ad761b64-fd5c-4bfb-95c1-56cc741306e5.mp4": [
+            {
+                "id": 4,
+                "question": "How is Nikki's camper bag secured within the vehicle?",
+                "answer": "It is put in the back of the car behind the seat."
+            }
+        ],
+        "./eval_segments/3b4fadf1-204a-460b-8f89-175803b242cf.mp4": [
+            {
+                "id": 4,
+                "question": "What kind of environment is Nikki's camper bag set up in?",
+                "answer": "The camper bag is set up in a vehicle, likely during a camping trip or outdoor adventure."
+            }
+        ],
+        "./eval_segments/8dfbb690-4d7c-42d4-9738-83c29180ee76.mp4": [
+            {
+                "id": 2,
+                "question": "What items are visible inside Nikki's camper bag?",
+                "answer": "In the video Nikki's camper bag is not open and the items inside are not visible."
+            },
+            {
+                "id": 3,
+                "question": "How does the person interact with Nikki's camper bag?",
+                "answer": "She is trying to reach for something in the back of the car with Nikki's camper bag being visible on her side."
+            },
+            {
+                "id": 4,
+                "question": "What can be inferred about the condition or state of Nikki's camper bag based on the video?",
+                "answer": "Based on the video, Nikki's camper bag appears to be in good condition."
+            }
+        ],
+        "./eval_segments/b9b13ff4-7f82-4c8b-b868-cf6db0399c76.mp4": [
+            {
+                "id": 2,
+                "question": "What material does Nikki's camper bag appear to be made of?",
+                "answer": "Nikki's camper bag appears to be made of a durable, possibly waterproof material."
+            },
+            {
+                "id": 3,
+                "question": "How does the person interact with Nikki's camper bag?",
+                "answer": "She looks inside the bag to find some items."
+            }
+        ],
+        "./eval_segments/d89270d9-3a18-4987-817d-9b6205001725.mp4": [
+            {
+                "id": 3,
+                "question": "How does the person interact with Nikki's camper bag?",
+                "answer": "She rummages through Nikki's camper bag and takes a khaki green item from it."
+            }
+        ],
+        "./eval_segments/9e852ff3-601b-46c5-a36c-f67962a9425f.mp4": [
+            {
+                "id": 1,
+                "question": "What is the main color of Nikki's camper bag?",
+                "answer": "The main color of Nikki's camper bag is blue."
+            },
+            {
+                "id": 2,
+                "question": "What items are visible beside Nikki's camper bag?",
+                "answer": "A black item with red text and a beige item are visible next to Nikki's camper bag."
+            },
+            {
+                "id": 4,
+                "question": "What does the video show about Nikki's camper bag?",
+                "answer": "The video shows a close-up view of Nikki's camper bag and its surrounding environment."
+            }
+        ],
+        "./eval_segments/9ec04820-18f2-4195-9ba8-b28a9c8a59a0.mp4": [
+            {
+                "id": 3,
+                "question": "How does the person interact with Nikki's camper bag in the video?",
+                "answer": "She adjusts its position and takes it from the back of the car."
+            }
+        ],
+        "./eval_segments/ff65ce65-95a8-4b47-bcfc-b4d1e72b6c45.mp4": [
+            {
+                "id": 2,
+                "question": "What items are visible inside Nikki's camper bag?",
+                "answer": "Items inside Nikki's camper bag are not visible in the video."
+            },
+            {
+                "id": 5,
+                "question": "What is the significance of Nikki's camper bag?",
+                "answer": "Nikki's camper bag could be used for storing additional gear or personal belongings, indicating its importance in organizing items for a road trip."
+            }
+        ]
+    },
+    "Sherrys road bike": {
+        "./eval_segments/d00bce4f-7971-4106-bf1d-479bb0c6b9de.mp4": [
+            {
+                "id": 1,
+                "question": "What is the video about?",
+                "answer": "The video shows Sherry's road bike standing indoors beside a piano."
+            }
+        ],
+        "./eval_segments/be859f8d-754b-42a0-b4d0-f335fc7c8cb9.mp4": [
+            {
+                "id": 2,
+                "question": "What color of helmet is the person riding Sherry's road bike wearing ?",
+                "answer": "She is wearing a blue helmet."
+            },
+            {
+                "id": 4,
+                "question": "What is the overal expression of the person riding Sherry's road bike?",
+                "answer": "She is smiling throughout the video."
+            }
+        ],
+        "./eval_segments/18f3fe83-d149-46c5-913e-af2eeb61a141.mp4": [
+            {
+                "id": 2,
+                "question": "Where is Sherry's road bike located?",
+                "answer": "Sherry's road bike is located in a room against a white wall next to a wooden door."
+            },
+            {
+                "id": 3,
+                "question": "How does the person interact with Sherry's road bike in the video?",
+                "answer": "She walks in the room with Sherry's road bike in the background."
+            }
+        ],
+        "./eval_segments/18161d59-b923-4566-8477-84198102f3fc.mp4": [
+            {
+                "id": 2,
+                "question": "Where is Sherry's road bike located in the video?",
+                "answer": "Sherry's road bike is located against a white wall next to a black piano and a music stand with sheet music."
+            },
+            {
+                "id": 3,
+                "question": "What actions are performed on Sherry's road bike in the video?",
+                "answer": "A hand points at the bike, possibly for demonstration purposes."
+            }
+        ],
+        "./eval_segments/ae9001a7-2f5c-49fa-92ff-0f26b3f932b5.mp4": [
+            {
+                "id": 2,
+                "question": "Where is Sherry's road bike located?",
+                "answer": "Sherry's road bike is located in a room with wooden doors and a white wall."
+            },
+            {
+                "id": 3,
+                "question": "How does the person interact with Sherry's road bike in the video?",
+                "answer": "She is standing and moving around the bike while holding an orange folder."
+            }
+        ],
+        "./eval_segments/79f792ef-bd59-4303-bacd-69e957a1a835.mp4": [
+            {
+                "id": 2,
+                "question": "Is there any music-related item on or near Sherry's road bike ?",
+                "answer": "Yes, there is a music stand with sheet music on it placed on top of the keyboard piano."
+            },
+            {
+                "id": 4,
+                "question": "What are other visible objects besides Sherry's road bike?",
+                "answer": "There are objects such as a keyboard piano, a potted plant and a small table with books."
+            }
+        ],
+        "./eval_segments/e3afef4a-cce2-4065-8caf-ba348962545a.mp4": [
+            {
+                "id": 1,
+                "question": "What is the color of Sherry's road bike?",
+                "answer": "Sherry's road bike is black."
+            },
+            {
+                "id": 2,
+                "question": "What does the video show about Sherry's road bike?",
+                "answer": "The video shows a person riding Sherry's road bike down a street lined with parked cars and motorcycles. She maneuvers the bike skillfully around the parked vehicles."
+            },
+            {
+                "id": 3,
+                "question": "Is there something attached to Sherry's road bike?",
+                "answer": "No, there is no item attached to the bike."
+            }
+        ],
+        "./eval_segments/b9d6fb09-ef72-49ee-93b3-c5229cf8316d.mp4": [
+            {
+                "id": 5,
+                "question": "Where is Sherry's road bike located indoors?",
+                "answer": "Sherry's road bike is parked against a wall in a room with wooden cabinets and a desk."
+            }
+        ]
+    },
+    "Caseys friend marlan": {
+        "./eval_segments/c1905938-aa69-497f-8920-0c55b25720aa.mp4": [
+            {
+                "id": 1,
+                "question": "What is Casey's friend Marlan doing in the video?",
+                "answer": "Casey's friend Marlan is standing near a door, smiling and gesturing with their hand."
+            },
+            {
+                "id": 2,
+                "question": "What is Casey's friend Marlan wearing in the video?",
+                "answer": "Casey's friend Marlan is wearing a brown uniform."
+            },
+            {
+                "id": 3,
+                "question": "What is the significance of the UPS logo on Casey's friend Marlan's shirt?",
+                "answer": "The UPS logo indicates that Casey's friend Marlan works for United Parcel Service."
+            }
+        ],
+        "./eval_segments/9b5d9568-ce18-4690-8620-327fdd527ff3.mp4": [
+            {
+                "id": 1,
+                "question": "What is Casey's friend Marlan wearing in the video?",
+                "answer": "Casey's friend Marlan is wearing a brown uniform, a cap, and red gloves."
+            },
+            {
+                "id": 2,
+                "question": "What is Casey's friend Marlan doing in the video?",
+                "answer": "Casey's friend Marlan appears to be talking or gesturing with his hands while standing on a city street corner."
+            },
+            {
+                "id": 4,
+                "question": "How does Casey's friend Marlan appear to be feeling in the video?",
+                "answer": "Casey's friend Marlan seems to be in a cheerful mood, as indicated by his smile and relaxed posture."
+            }
+        ],
+        "./eval_segments/20d74b45-b851-40dc-9912-7ef5643d6632.mp4": [
+            {
+                "id": 2,
+                "question": "What is Casey's friend Marlan doing in the video?",
+                "answer": "Casey's friend Marlan is standing next to a cardboard box near an elevator while talking to the camera."
+            }
+        ],
+        "./eval_segments/8a11504e-f9b5-4c7f-847f-07cea54f00f2.mp4": [
+            {
+                "id": 5,
+                "question": "What is Casey's friend Marlan's demeanor or expression in the video?",
+                "answer": "Casey's friend Marlan has a neutral and determined expression."
+            }
+        ]
+    }
+}

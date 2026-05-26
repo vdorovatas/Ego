@@ -1,0 +1,430 @@
+{
+    "Alexs everyday bag": {
+        "./data/validation/Alexs everyday bag/50.png": {
+            "question": "What is the primary color of <sks> ?",
+            "options": {
+                "A": "Black",
+                "B": "Brown"
+            },
+            "correct_answer": "B"
+        },
+        "./data/validation//Alexs everyday bag/260.png": {
+            "question": "What type of design does <sks> have ?",
+            "options": {
+                "A": "Monogram",
+                "B": "Solid-color"
+            },
+            "correct_answer": "A"
+        },
+        "./data/validation//Alexs everyday bag/1540.png": {
+            "question": "What is the size of <sks> ?",
+            "options": {
+                "A": "Small/compact",
+                "B": "Large/oversized"
+            },
+            "correct_answer": "A"
+        }
+    },
+    "Alexs hat": {
+        "./data/validation//Alexs hat/110.png": {
+            "question": "What material does <sks> appear to be made of ?",
+            "options": {
+                "A": "Straw",
+                "B": "Fabric"
+            },
+            "correct_answer": "A"
+        },
+        "./data/validation//Alexs hat/1210.png": {
+            "question": "Where is <sks> placed in the image ?",
+            "options": {
+                "A": "On Alex's head",
+                "B": "On the wall"
+            },
+            "correct_answer": "B"
+        },
+        "./data/validation//Alexs hat/390.png": {
+            "question": "What decoration does <sks> have ?",
+            "options": {
+                "A": "A black ribbon",
+                "B": "A pink band"
+            },
+            "correct_answer": "A"
+        },
+        "./data/validation//Alexs hat/500.png": {
+            "question": "What color is <sks> ?",
+            "options": {
+                "A": "Beige or tan",
+                "B": "Black"
+            },
+            "correct_answer": "A"
+        }
+    },
+    "Blippis shoes": {
+        "./data/validation//Blippis shoes/200.png": {
+            "question": "Are <sks> placed on a shelf??",
+            "options": {
+                "A": "Yes",
+                "B": "No"
+            },
+            "correct_answer": "B"
+        },
+        "./data/validation//Blippis shoes/2060.png": {
+            "question": "Is Blippie wearing <sks> ?",
+            "options": {
+                "A": "Yes",
+                "B": "No"
+            },
+            "correct_answer": "B"
+        },
+        "./data/validation//Blippis shoes/2080.png": {
+            "question": "What color is <sks> ?",
+            "options": {
+                "A": "Brown",
+                "B": "Blue and Orange"
+            },
+            "correct_answer": "B"
+        }
+    },
+    "Caseys boosted board": {
+        "./data/validation//Caseys boosted board/100.png": {
+            "question": "What design is featured on <sks> ?",
+            "options": {
+                "A": "A red cross",
+                "B": "A green arrow"
+            },
+            "correct_answer": "B"
+        },
+        "./data/validation//Caseys boosted board/840.png": {
+            "question": "Where is <sks> placed in relation to the environment ?",
+            "options": {
+                "A": "On a pedestrian walkway",
+                "B": "On a paved path near the beach"
+            },
+            "correct_answer": "B"
+        },
+        "./data/validation//Caseys boosted board/630.png": {
+            "question": "What aspect of <sks> suggests it is an electric model ?",
+            "options": {
+                "A": "Its size and shape",
+                "B": "Its placement on a flat surface"
+            },
+            "correct_answer": "A"
+        }
+    },
+    "Caseys friend marlan": {
+        "./data/validation//Caseys friend marlan/160.png": {
+            "question": "What is <sks> likely doing in this image ?",
+            "options": {
+                "A": "Delivering packages",
+                "B": "Riding a bike"
+            },
+            "correct_answer": "A"
+        },
+        "./data/validation//Caseys friend marlan/150.png": {
+            "question": "Which one is <sks> ?",
+            "options": {
+                "A": "The woman riding a blue bike",
+                "B": "The man holding a trolley of boxes"
+            },
+            "correct_answer": "B"
+        },
+        "./data/validation//Caseys friend marlan/40.png": {
+            "question": "Which one is <sks> in the image ?",
+            "options": {
+                "A": "The girl behind a box",
+                "B": "The guy at the center of the image"
+            },
+            "correct_answer": "B"
+        },
+        "./data/validation//Caseys friend marlan/110.png": {
+            "question": "What is <sks> doing ?",
+            "options": {
+                "A": "Stepping into the zebra path",
+                "B": "Smiling and looking to his side"
+            },
+            "correct_answer": "B"
+        },
+        "./data/validation//Caseys friend marlan/210.png": {
+            "question": "What is <sks> doing ?",
+            "options": {
+                "A": "Holding a dolly's handles",
+                "B": "Crossing the street"
+            },
+            "correct_answer": "A"
+        }
+    },
+    "Caseys son": {
+        "./data/validation//Caseys son/470.png": {
+            "question": "Is <sks> wearing sunglasses ?",
+            "options": {
+                "A": "Yes",
+                "B": "No"
+            },
+            "correct_answer": "B"
+        },
+        "./data/validation//Caseys son/350.png": {
+            "question": "What is <sks> wearing ?",
+            "options": {
+                "A": "A white shirt",
+                "B": "A pink shirt"
+            },
+            "correct_answer": "A"
+        },
+        "./data/validation//Caseys son/190.png": {
+            "question": "What is <sks> doing ?",
+            "options": {
+                "A": "Lying on their stomach",
+                "B": "Sitting on the sand"
+            },
+            "correct_answer": "A"
+        },
+        "./data/validation//Caseys son/20.png": {
+            "question": "What is behind <sks>?",
+            "options": {
+                "A": "Blue sea and sandy beach",
+                "B": "A person in swimwear"
+            },
+            "correct_answer": "A"
+        },
+        "./data/validation//Caseys son/290.png": {
+            "question": "What is <sks> doing ?",
+            "options": {
+                "A": "Holding the steering wheel",
+                "B": "Touching their face"
+            },
+            "correct_answer": "B"
+        }
+    },
+    "Gabs puppy lili": {
+        "./data/validation//Gabs puppy lili/780.png": {
+            "question": "What is the <sks>'s expression or demeanor in the image? ?",
+            "options": {
+                "A": "Aggressive and tense",
+                "B": "Relaxed and calm"
+            },
+            "correct_answer": "B"
+        },
+        "./data/validation//Gabs puppy lili/340.png": {
+            "question": "Where is <sks> sitting ?",
+            "options": {
+                "A": "On a bed",
+                "B": "On the ground"
+            },
+            "correct_answer": "A"
+        },
+        "./data/validation//Gabs puppy lili/200.png": {
+            "question": "What is <sks> wearing ?",
+            "options": {
+                "A": "A white top",
+                "B": "A red top"
+            },
+            "correct_answer": "B"
+        }
+    },
+    "Nikkis camper bag": {
+        "./data/validation//Nikkis camper bag/30.png": {
+            "question": "Where is <sks> located in the image?",
+            "options": {
+                "A": "On the front passenger seat",
+                "B": "In the backseat"
+            },
+            "correct_answer": "B"
+        },
+        "./data/validation//Nikkis camper bag/2140.png": {
+            "question": "What color is <sks> ?",
+            "options": {
+                "A": "Dark Blue",
+                "B": "Orange"
+            },
+            "correct_answer": "A"
+        },
+        "./data/validation//Nikkis camper bag/1620.png": {
+            "question": "Does <sks> have a gray zip ?",
+            "options": {
+                "A": "Yes",
+                "B": "No"
+            },
+            "correct_answer": "A"
+        },
+        "./data/validation//Nikkis camper bag/2360.png": {
+            "question": "What material does <sks> seem to be made of?",
+            "options": {
+                "A": "A soft fabric material",
+                "B": "A hard plastic material"
+            },
+            "correct_answer": "A"
+        },
+        "./data/validation//Nikkis camper bag/800.png": {
+            "question": "What is the size of <sks> ?",
+            "options": {
+                "A": "Large",
+                "B": "Small and compact"
+            },
+            "correct_answer": "B"
+        }
+    },
+    "Nikkis car": {
+        "./data/validation//Nikkis car/4160-car_double.png": {
+            "question": "What color is <sks>?",
+            "options": {
+                "A": "White",
+                "B": "Silver green"
+            },
+            "correct_answer": "B"
+        },
+        "./data/validation//Nikkis car/3490-car_double.png": {
+            "question": "Is there a dog lying down in <sks>?",
+            "options": {
+                "A": "Yes",
+                "B": "No"
+            },
+            "correct_answer": "A"
+        },
+        "./data/validation//Nikkis car/130.png": {
+            "question": "What type of car is <sks> ?",
+            "options": {
+                "A": "A white truck",
+                "B": "A silver green sedan"
+            },
+            "correct_answer": "B"
+        },
+        "./data/validation//Nikkis car/5760.png": {
+            "question": "Does <sks> have a roof cargo box ?",
+            "options": {
+                "A": "Yes",
+                "B": "No"
+            },
+            "correct_answer": "A"
+        },
+        "./data/validation//Nikkis car/2790.png": {
+            "question": "Which is <sks> ?",
+            "options": {
+                "A": "The Dark-blue van at the back",
+                "B": "The light green car in front"
+            },
+            "correct_answer": "B"
+        }
+    },
+    "Reynards keyboard": {
+        "./data/validation//Reynards keyboard/1170-keyboard_double.png": {
+            "question": "Where is <sks> positioned in the setup?",
+            "options": {
+                "A": "In front of the monitor",
+                "B": "In front of the pot"
+            },
+            "correct_answer": "A"
+        },
+        "./data/validation//Reynards keyboard/1510.png": {
+            "question": "What is <sks> placed on?",
+            "options": {
+                "A": "A black desk mat",
+                "B": "A wodden desk"
+            },
+            "correct_answer": "A"
+        },
+        "./data/validation//Reynards keyboard/960.png": {
+            "question": "What does the setup suggest about the usage of <sks> ?",
+            "options": {
+                "A": "It's part of a writing or work setup.",
+                "B": "It's used exclusively for gaming."
+            },
+            "correct_answer": "A"
+        },
+        "./data/validation//Reynards keyboard/300.png": {
+            "question": "What color is <sks>?",
+            "options": {
+                "A": "Gray",
+                "B": "Black"
+            },
+            "correct_answer": "B"
+        }
+    },
+    "Reynards work chair": {
+        "./data/validation//Reynards work chair/1770-chair_double.png": {
+            "question": "What is the primary purpose <sks> in this setup ?",
+            "options": {
+                "A": "For office",
+                "B": "For casual lounging"
+            },
+            "correct_answer": "A"
+        },
+        "./data/validation//Reynards work chair/480.png": {
+            "question": "What color is <sks>?",
+            "options": {
+                "A": "Gray",
+                "B": "Black"
+            },
+            "correct_answer": "A"
+        }
+    },
+    "Sherrys road bike": {
+        "./data/validation//Sherrys road bike/90.png": {
+            "question": "What is <sks>'s owner wearing?",
+            "options": {
+                "A": "Red top and White shorts",
+                "B": "Black costume with orange sleevs"
+            },
+            "correct_answer": "B"
+        }
+    },
+    "Zaks dog coffee": {
+        "./data/validation//Zaks dog coffee/150.png": {
+            "question": "What color is <sks>'s coat ?",
+            "options": {
+                "A": "Brown",
+                "B": "Golden"
+            },
+            "correct_answer": "A"
+        },
+        "./data/validation//Zaks dog coffee/40.png": {
+            "question": "Is <sks> playing fetch or participating in training?",
+            "options": {
+                "A": "playing fetch",
+                "B": "participating in training"
+            },
+            "correct_answer": "B"
+        },
+        "./data/validation//Zaks dog coffee/220.png": {
+            "question": "Where is <sks>?",
+            "options": {
+                "A": "At home",
+                "B": "At a dog school"
+            },
+            "correct_answer": "B"
+        },
+        "./data/validation//Zaks dog coffee/30.png": {
+            "question": "What is <sks> doing ?",
+            "options": {
+                "A": "Bending down",
+                "B": "Standing up on kitchen sink"
+            },
+            "correct_answer": "B"
+        }
+    },
+    "Zaks dog kona": {
+        "./data/validation//Zaks dog kona/820.png": {
+            "question": "What is <sks> doing?",
+            "options": {
+                "A": "Interacting with a person",
+                "B": "Playing alone"
+            },
+            "correct_answer": "A"
+        },
+        "./data/validation//Zaks dog kona/1170.png": {
+            "question": "Where is <sks>?",
+            "options": {
+                "A": "On the couch",
+                "B": "Inside a cage"
+            },
+            "correct_answer": "B"
+        },
+        "./data/validation//Zaks dog kona/940.png": {
+            "question": "What is <sks> doing ?",
+            "options": {
+                "A": "Sniffing the ground",
+                "B": "Lying down"
+            },
+            "correct_answer": "A"
+        }
+    }
+}

@@ -1,0 +1,615 @@
+{
+    "bo": {
+        "train": [
+            "7.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png",
+            "8.png",
+            "9.png"
+        ]
+    },
+    "brown-duck": {
+        "train": [
+            "4.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png",
+            "8.png",
+            "9.png"
+        ]
+    },
+    "butin": {
+        "train": [
+            "3.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png"
+        ]
+    },
+    "cat-cup": {
+        "train": [
+            "0.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png"
+        ]
+    },
+    "chua-thien-mu": {
+        "train": [
+            "3.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png"
+        ]
+    },
+    "ciin": {
+        "train": [
+            "1.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png"
+        ]
+    },
+    "denisdang": {
+        "train": [
+            "6.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png",
+            "8.png",
+            "9.png"
+        ]
+    },
+    "dragon": {
+        "train": [
+            "3.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png",
+            "8.png",
+            "9.png"
+        ]
+    },
+    "duck-banana": {
+        "train": [
+            "4.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png",
+            "8.png",
+            "9.png"
+        ]
+    },
+    "dug": {
+        "train": [
+            "1.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png"
+        ]
+    },
+    "elephant": {
+        "train": [
+            "2.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png",
+            "8.png",
+            "9.png"
+        ]
+    },
+    "fire": {
+        "train": [
+            "2.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png",
+            "8.png",
+            "9.png"
+        ]
+    },
+    "henry": {
+        "train": [
+            "2.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png"
+        ]
+    },
+    "khanhvy": {
+        "train": [
+            "6.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png",
+            "8.png",
+            "9.png"
+        ]
+    },
+    "lamb": {
+        "train": [
+            "3.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png",
+            "8.png",
+            "9.png"
+        ]
+    },
+    "mam": {
+        "train": [
+            "5.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png",
+            "8.png",
+            "9.png"
+        ]
+    },
+    "marie-cat": {
+        "train": [
+            "3.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png",
+            "8.png",
+            "9.png"
+        ]
+    },
+    "mydieu": {
+        "train": [
+            "2.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png"
+        ]
+    },
+    "neurips-cup": {
+        "train": [
+            "9.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png",
+            "8.png",
+            "9.png"
+        ]
+    },
+    "nha-tho-hanoi": {
+        "train": [
+            "1.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png"
+        ]
+    },
+    "nha-tho-hcm": {
+        "train": [
+            "2.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png"
+        ]
+    },
+    "oong": {
+        "train": [
+            "1.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png",
+            "8.png",
+            "9.png"
+        ]
+    },
+    "phuc-map": {
+        "train": [
+            "5.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png",
+            "8.png",
+            "9.png"
+        ]
+    },
+    "pig-cup": {
+        "train": [
+            "2.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png"
+        ]
+    },
+    "pusheen-cup": {
+        "train": [
+            "1.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png"
+        ]
+    },
+    "shiba-black": {
+        "train": [
+            "5.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png",
+            "8.png",
+            "9.png"
+        ]
+    },
+    "shiba-gray": {
+        "train": [
+            "7.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "10.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png",
+            "8.png",
+            "9.png"
+        ]
+    },
+    "shiba-sleep": {
+        "train": [
+            "5.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png",
+            "8.png",
+            "9.png"
+        ]
+    },
+    "shiba-yellow": {
+        "train": [
+            "9.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png",
+            "8.png",
+            "9.png"
+        ]
+    },
+    "thao": {
+        "train": [
+            "2.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png",
+            "8.png",
+            "9.png"
+        ]
+    },
+    "thap-but": {
+        "train": [
+            "0.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png"
+        ]
+    },
+    "thap-cham": {
+        "train": [
+            "4.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png"
+        ]
+    },
+    "thuytien": {
+        "train": [
+            "6.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png",
+            "8.png",
+            "9.png"
+        ]
+    },
+    "tokyo-keyboard": {
+        "train": [
+            "1.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png"
+        ]
+    },
+    "toodles-galore": {
+        "train": [
+            "9.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png",
+            "8.png",
+            "9.png"
+        ]
+    },
+    "viruss": {
+        "train": [
+            "6.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png",
+            "8.png",
+            "9.png"
+        ]
+    },
+    "water": {
+        "train": [
+            "1.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png",
+            "8.png",
+            "9.png"
+        ]
+    },
+    "willinvietnam": {
+        "train": [
+            "9.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png",
+            "8.png",
+            "9.png"
+        ]
+    },
+    "yellow-duck": {
+        "train": [
+            "6.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png",
+            "8.png",
+            "9.png"
+        ]
+    },
+    "yuheng": {
+        "train": [
+            "0.png"
+        ],
+        "val": [
+            "0.png",
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png"
+        ]
+    }
+}
